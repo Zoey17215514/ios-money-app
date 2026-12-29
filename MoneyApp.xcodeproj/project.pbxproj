@@ -8,12 +8,11 @@
 
 /* Begin PBXBuildFile section */
 		BFC13B5F30E3C13C00F03FA8 /* MoneyAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC13B5E30E3C13C00F03FA8 /* MoneyAppApp.swift */; };
-		BFC13B6130E3C13C00F03FA8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC13B6030E3C13C00F03FA8 /* ContentView.swift */; };
 		BFC13B6330E3C13D00F03FA8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BFC13B6230E3C13D00F03FA8 /* Assets.xcassets */; };
-		BFC13B6630E3C13D00F03FA8 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BFC13B6530E3C13D00F03FA8 /* Preview Assets.xcassets */; };
 		BFC13B7030E3C13E00F03FA8 /* MoneyAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC13B6F30E3C13E00F03FA8 /* MoneyAppTests.swift */; };
 		BFC13B7A30E3C13E00F03FA8 /* MoneyAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC13B7930E3C13E00F03FA8 /* MoneyAppUITests.swift */; };
 		BFC13B7C30E3C13E00F03FA8 /* MoneyAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC13B7B30E3C13E00F03FA8 /* MoneyAppUITestsLaunchTests.swift */; };
+		BFC13B8930E3C50E00F03FA8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC13B8830E3C50E00F03FA8 /* ContentView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -36,14 +35,13 @@
 /* Begin PBXFileReference section */
 		BFC13B5B30E3C13C00F03FA8 /* MoneyApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoneyApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BFC13B5E30E3C13C00F03FA8 /* MoneyAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyAppApp.swift; sourceTree = "<group>"; };
-		BFC13B6030E3C13C00F03FA8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		BFC13B6230E3C13D00F03FA8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		BFC13B6530E3C13D00F03FA8 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		BFC13B6B30E3C13E00F03FA8 /* MoneyAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoneyAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		BFC13B6F30E3C13E00F03FA8 /* MoneyAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyAppTests.swift; sourceTree = "<group>"; };
 		BFC13B7530E3C13E00F03FA8 /* MoneyAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoneyAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		BFC13B7930E3C13E00F03FA8 /* MoneyAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyAppUITests.swift; sourceTree = "<group>"; };
 		BFC13B7B30E3C13E00F03FA8 /* MoneyAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		BFC13B8830E3C50E00F03FA8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -95,7 +93,6 @@
 			isa = PBXGroup;
 			children = (
 				BFC13B5E30E3C13C00F03FA8 /* MoneyAppApp.swift */,
-				BFC13B6030E3C13C00F03FA8 /* ContentView.swift */,
 				BFC13B6230E3C13D00F03FA8 /* Assets.xcassets */,
 				BFC13B6430E3C13D00F03FA8 /* Preview Content */,
 			);
@@ -105,7 +102,7 @@
 		BFC13B6430E3C13D00F03FA8 /* Preview Content */ = {
 			isa = PBXGroup;
 			children = (
-				BFC13B6530E3C13D00F03FA8 /* Preview Assets.xcassets */,
+				BFC13B8830E3C50E00F03FA8 /* ContentView.swift */,
 			);
 			path = "Preview Content";
 			sourceTree = "<group>";
@@ -231,7 +228,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				BFC13B6630E3C13D00F03FA8 /* Preview Assets.xcassets in Resources */,
 				BFC13B6330E3C13D00F03FA8 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -257,8 +253,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				BFC13B6130E3C13C00F03FA8 /* ContentView.swift in Sources */,
 				BFC13B5F30E3C13C00F03FA8 /* MoneyAppApp.swift in Sources */,
+				BFC13B8930E3C50E00F03FA8 /* ContentView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
